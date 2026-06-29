@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyCharm / IDE
+.idea/
+
+# Environment / secrets
+.env
+*.env
+
+# Data files - private or large datasets
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.joblib
+
+# Private folders
+data/raw/
+data/private/
+private/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Machine learning artifacts
+*.pt
+*.pth
+*.onnx
+
+# Experiment artifacts / generated data
+experiments/**/data/
+experiments/**/models/
+experiments/**/sources/
+
+# Optional generated reports / external source documents
+*.pdf
+
+# Secret configuration files
+**/keys.yaml
+**/keys.yml
+**/secrets.yaml
+**/secrets.yml
